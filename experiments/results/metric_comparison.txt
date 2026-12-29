@@ -80,3 +80,17 @@ title_overlap_ratio         396
       title_overlap         120
 
 Feature importance type: Split count
+
+========== FINAL TEST RESULTS ==========
+Evaluated queries: 300
+Candidate Recall@100: 0.9577
+
+Method                Recall@10       MRR@10      NDCG@10
+----------------------------------------------------------
+BM25                     0.7740       0.6186       0.6519
+Dense                    0.7833       0.6047       0.6451
+Hybrid                   0.8059       0.6505       0.6841
+Cross-Encoder            0.8172       0.6582       0.6901
+LambdaMART               0.8616       0.7175       0.7472
+
+Final test evaluation completed!

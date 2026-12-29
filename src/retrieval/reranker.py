@@ -1,6 +1,6 @@
 
 from sentence_transformers import CrossEncoder
-
+import torch
 
 class CrossEncoderReranker:
 
@@ -10,7 +10,12 @@ class CrossEncoderReranker:
     ):
         print(f"Loading Cross-Encoder: {model_name}")
 
-        self.model = CrossEncoder(model_name)
+        if not torch.cuda.is_available():
+            raise RuntimeError("CUDA is not available!")
+        
+        self.model = CrossEncoder(model_name, device="cuda")
+
+        print("Cross-Encoder device:", self.model.device)
 
     def rerank(self, query, candidates, top_k=10):
 
