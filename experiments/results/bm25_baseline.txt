@@ -4,6 +4,9 @@ Library: rank-bm25
 Corpus size: 5183
 Evaluation queries: 809
 
+dense_model_name="sentence-transformers/all-MiniLM-L6-v2"
+rerank_model_name="cross-encoder/ms-marco-MiniLM-L-6-v2"
+
 ========== BM25 RETRIEVAL EVALUATION ==========
 Evaluated queries: 809
 Recall@10: 0.7837
