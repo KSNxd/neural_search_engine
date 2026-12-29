@@ -1,0 +1,23 @@
+Dataset: SciFact
+Method: BM25
+Library: rank-bm25
+Corpus size: 5183
+Evaluation queries: 809
+
+========== BM25 RETRIEVAL EVALUATION ==========
+Evaluated queries: 809
+Recall@10: 0.7837
+MRR@10: 0.6242git 
+NDCG@10: 0.6584
+
+========== DENSE RETRIEVAL EVALUATION ==========
+Evaluated queries: 809
+Recall@10: 0.7856
+MRR@10:    0.6261
+NDCG@10:   0.6602
+
+========== HYBRID RETRIEVAL EVALUATION ==========
+Evaluated queries: 809
+Recall@10: 0.8182
+MRR@10:    0.6608
+NDCG@10:   0.6940
