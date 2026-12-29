@@ -24,3 +24,59 @@ Evaluated queries: 809
 Recall@10: 0.8182
 MRR@10:    0.6608
 NDCG@10:   0.6940
+
+========== RERANKING EVALUATION ==========
+Evaluated queries: 809
+
+Candidate Recall@100: 0.9528
+
+--- Hybrid Retrieval ---
+Recall@10: 0.8182
+MRR@10:    0.6608
+NDCG@10:   0.6940
+
+--- Hybrid + Cross-Encoder ---
+Recall@10: 0.8336
+MRR@10:    0.6811
+NDCG@10:   0.7132
+
+========== LTR VALIDATION RESULTS ==========
+Validation queries: 162
+Candidate Recall@100: 0.9537
+
+--- Hybrid RRF ---
+Recall@10: 0.8287
+MRR@10:    0.6607
+NDCG@10:   0.6950
+
+--- Hybrid + Cross-Encoder ---
+Recall@10: 0.8390
+MRR@10:    0.6731
+NDCG@10:   0.7073
+
+--- Hybrid + Cross-Encoder + LambdaMART ---
+Recall@10: 0.8688
+MRR@10:    0.7428
+NDCG@10:   0.7621
+
+Best iteration: 165
+Model saved to models/ltr_ranker.joblib
+
+LTR experiment completed!
+
+
+========== FEATURE IMPORTANCE ==========
+
+            Feature  Importance
+    document_length        1140
+cross_encoder_score         731
+          rrf_score         533
+        dense_score         491
+         bm25_score         453
+title_overlap_ratio         396
+         dense_rank         381
+       query_length         353
+          bm25_rank         352
+      title_overlap         120
+
+Feature importance type: Split count
